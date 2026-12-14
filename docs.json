@@ -50,6 +50,12 @@
             ]
           },
           {
+            "group": "Network",
+            "pages": [
+              "network/overview"
+            ]
+          },
+          {
             "group": "Funds",
             "pages": [
               "funds/overview"
